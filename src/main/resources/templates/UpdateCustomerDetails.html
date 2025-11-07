@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<center>
+<h2>Update Customer Details</h2>
+<form action="updatecustomerdetails">
+
+<input th:value="${singleObject.customername}" name="customername"><br><br>
+<input th:value="${singleObject.customeremailid}" name="customeremailid" hidden="true"><br><br>
+<input th:value="${singleObject.mobilenumber}" name="mobilenumber"><br><br>
+<input th:value="${singleObject.password}" name="password"><br><br>
+<input th:value="${singleObject.gender}" name="gender"><br><br>
+<input th:value="${singleObject.address}" name="address"><br><br>
+<input type="submit">
+
+</form>
+</center>
+</body>
+</html>

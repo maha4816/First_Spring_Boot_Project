@@ -1,0 +1,26 @@
+@charset "UTF-8";
+body{
+	background-color:#f8f4fc
+}
+#login{
+	font-weight:bold;
+    border-radius:10px;
+    text-transform: capitalize;
+}
+.login{
+	border:solid purple;
+	border-radius:8px;
+	 height: 120px;
+    width: 200px;
+    background-color:lavender;
+}
+input{
+	 border-radius:7px;
+}
+.registration{
+	border:solid purple;
+	border-radius:8px;
+	 height: 280px;
+    width: 190px;
+    background-color:lavender;
+}

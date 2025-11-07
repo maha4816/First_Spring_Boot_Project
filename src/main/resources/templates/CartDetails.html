@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<center>
+<h2>Cart Details</h2>
+<h4 th:text="${customer}" style="color:violet";></h4>
+<table border="2" cellspacing="0" cellpadding="6">
+<tr>
+<th>CartId</th>
+<th>Emailid</th>
+<th>Product Id</th>
+</tr>
+<tr>
+<tr th:each ="cart:${allAttributes}">
+<td th:text="${cart.cartid}"></td>
+<td th:text="${cart.customeremailid}"></td>
+<td th:text="${cart.productid}"></td>
+
+<td>
+<form>
+<input type="submit" value="BUY">
+</form>
+</td>
+<td>
+<form action="deletecartdetail">
+<input th:value="${cart.cartid}" hidden="true" name="cartid">
+<input type="submit" value="DELETE">
+</form>
+</td>
+</tr>
+
+</table>
+</center>
+</body>
+</html>

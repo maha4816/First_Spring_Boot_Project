@@ -1,0 +1,18 @@
+@charset "UTF-8";
+table{
+	border:solid;
+	border-radius:8px;
+	text-align:center;
+}
+.inp{
+	font-weight:bold;
+    border-radius:10px;
+    text-transform: capitalize;
+}
+#search{
+	font-weight:bold;
+	border-radius:10px;
+	text-transform: capitalize;
+}
+
+

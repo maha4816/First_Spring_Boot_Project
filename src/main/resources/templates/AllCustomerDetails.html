@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<center>
+<form action="getbyname">
+<input placeholder="search by using name" name="customername">
+<input type="submit" value="search"> 
+</form>
+<form action="filtercustomer">
+<input placeholder="search by name or emailid or password or address or gender" name="filter">
+<input type="submit" value="search"> 
+</form>
+<table border="2" cellspacing="0">
+<tr>
+<th>name</th>
+<th>emailid</th>
+<th>mobilenumber</th>
+<th>password</th>
+<th>gender</th>
+<th>adress</th>
+</tr>
+<tr th:each ="coustmer:${allAttributes}">
+<td th:text="${coustmer.customername}"></td>
+<td th:text="${coustmer.customeremailid}"></td>
+<td th:text="${coustmer.mobilenumber}"></td>
+<td th:text="${coustmer.password}"></td>
+<td th:text="${coustmer.gender}"></td>
+<td th:text="${coustmer.address}"></td>
+<td><form action="UpdateCustomer">
+<input th:value="${coustmer.customeremailid}" hidden="true" name="emailid">
+<input type="submit" value="UPDATE"></form></td>
+
+<td><form action="deletecustomer">
+<input th:value="${coustmer.customeremailid}" hidden="true" name="emailid">
+<input type="submit" value="DELETE"></form></td>
+</tr>
+</table>
+
+</center>
+
+</body>
+</html>
